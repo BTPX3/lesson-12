@@ -1,0 +1,16 @@
+@use "../abstracts/index" as inx;
+
+:root {
+  --container-size: 1200px;
+}
+
+body {
+  background: inx.$bg-white-color;
+  color: inx.$text-color;
+  font-family: inx.$font-family;
+}
+
+.container {
+  box-sizing: border-box;
+  padding: 0 calc(50vw - calc(var(--container-size) / 2));
+}

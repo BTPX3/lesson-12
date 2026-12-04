@@ -1,0 +1,68 @@
+@use "../abstracts/index" as inx;
+
+.about {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 32px;
+
+  &__wrap {
+    opacity: 0.8;
+    margin: 96px 24px;
+    background-color: inx.$bg-color;
+    padding: 64px;
+    display: flex;
+    align-items: center;
+    gap: 48px;
+    max-width: var(--container-size);
+    align-items: stretch;
+  }
+
+  &__img {
+    width: 100%;
+    max-width: 485px;
+    max-height: 350px;
+    height: auto;
+    object-fit: cover;
+    flex-shrink: 0; /* запрещает картинке сжиматься, если текста много */
+  }
+
+  &__text {
+    gap: 24px;
+    display: grid;
+    align-items: start;
+    align-content: start;
+
+    &-heading {
+      display: flex;
+      flex-direction: column;
+      align-items: flex-start;
+      gap: 8;
+    }
+  }
+
+  &__title {
+    margin: 0;
+    font-size: 24px;
+    line-height: 120%;
+    font-weight: 600;
+    letter-spacing: -0.48px;
+  }
+
+  &__subtitle {
+    margin: 0;
+    color: inx.$secondary-text-color;
+    font-size: 20px;
+    line-height: 120%;
+    font-weight: 400;
+    color: inx.$secondary-text-color;
+  }
+
+  &__text {
+    color: inx.$text-color;
+    font-size: 16px;
+    line-height: 140%;
+    font-weight: 400;
+    flex: 1 0 0;
+  }
+}
