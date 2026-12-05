@@ -12,6 +12,12 @@
   <body>
     <header class="header container">
       <h1 class="header__name">Сергій Шевченко</h1>
+      <input type="checkbox" id="burger-toggle" class="header__burger-checkbox" aria-hidden="true" />
+      <label for="burger-toggle" class="header__burger" aria-label="Відкрити меню">
+        <span></span>
+        <span></span>
+        <span></span>
+      </label>
       <nav class="header__nav">
         <ul class="header__nav-list">
           <li class="header__nav-item">
@@ -42,8 +48,8 @@
             <p class="hero__subtitle">Психологічна підтримка для дорослих у Харкові — очно та онлайн. Конфіденційно, дбайливо, без осуду.</p>
           </div>
           <div class="hero__buttons">
-            <button class="btn-know">Дізнатися більше</button>
-            <button class="btn-login">Записатися на консультацію</button>
+            <button class="btn-know hero-k">Дізнатися більше</button>
+            <button class="btn-login hero-l">Записатися на консультацію</button>
           </div>
         </div>
       </section>
@@ -218,7 +224,6 @@
       <div class="footer__wrap">
         <div class="footer__contact">
           <h2 class="footer__title">Сергій Шевченко</h2>
-
           <div class="footer__socials">
             <a href="#" class="footer__social-media" aria-label="X (Twitter)">
               <img src="./images/Xlogo.svg" alt="" class="footer__logo" />
@@ -234,7 +239,6 @@
             </a>
           </div>
         </div>
-
         <div class="footer__navigation">
           <nav class="footer__col" aria-label="Навігація">
             <h3 class="footer__title-nav">Навігація</h3>

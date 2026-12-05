@@ -17,17 +17,13 @@
     max-width: var(--container-size);
   }
 
-  &__text {
-    margin-left: 24px;
-    margin-right: 24px;
-  }
-
   &__title {
     margin: 0;
     font-size: 72px;
     line-height: 120%;
     font-weight: 700;
     letter-spacing: -2.16px;
+    margin-bottom: 8px;
   }
 
   &__subtitle {
@@ -46,6 +42,18 @@
 }
 
 @media screen and (max-width: 768px) {
+  .btn-know.hero-k {
+    width: 300px;
+  }
+
+  .btn-login.hero-l {
+    width: 300px;
+    &::after {
+      content: "Записатися на консультацію";
+      font-size: 16px;
+    }
+  }
+
   .hero {
     &__wrap {
       margin: 120px 16px 64px;
@@ -63,5 +71,31 @@
       font-weight: 700;
       letter-spacing: -0.96px;
     }
+
+    &__buttons {
+      flex-direction: column;
+      gap: 8px;
+    }
+  }
+}
+
+@media screen and (max-width: 360px) {
+  .hero {
+    background-color: inx.$secondary-bg-color;
+    &__wrap {
+      margin: 72px 12px 24px;
+      padding: 96px 12px;
+    }
+
+    &__title {
+      font-size: 36px;
+      letter-spacing: -0.72px;
+    }
+
+    &__subtitle {
+      font-size: 18px;
+      color: inx.$text-color;
+    }
+
   }
 }

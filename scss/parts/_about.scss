@@ -86,3 +86,17 @@
     }
   }
 }
+
+@media screen and (max-width: 360px) {
+  .about {
+    background-color: inx.$bg-color;
+    &__wrap {
+      padding: 0;
+      margin: 88px 16px;
+      & img {
+        content: url("../images/Image3.jpg");
+      }
+    }
+
+  }
+}

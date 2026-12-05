@@ -4,9 +4,12 @@
   display: flex;
   flex-direction: column;
   align-items: center;
+  padding: 0 24px;
+  box-sizing: border-box;
+  width: 100%;
 
   &__wrap {
-    margin: 96px 24px;
+    margin: 96px 0;
     width: 100%;
     max-width: var(--container-size);
     background-color: inx.$bg-color;
@@ -44,7 +47,6 @@
   &__container {
     width: 100%;
     display: grid;
-    // min(100%, 300px) не даст колонке стать шире экрана на узких телефонах
     grid-template-columns: repeat(auto-fit, minmax(min(100%, 300px), 1fr));
     gap: 48px;
   }
@@ -56,7 +58,8 @@
     background-color: inx.$bg-color;
     border: 1px solid inx.$border-color;
     border-radius: 8px;
-    min-width: 300px;
+    min-width: 0;
+    box-sizing: border-box;
 
     &-desc {
       margin: 0;
@@ -91,7 +94,7 @@
     width: 40px;
     height: 40px;
     border-radius: 9999px;
-    object-fit: cover; // не сплющивает лицо, если исходник не квадратный
+    object-fit: cover;
     flex-shrink: 0;
   }
 
@@ -105,7 +108,7 @@
     margin: 0;
     font-weight: 600;
     font-size: 16px;
-    line-height: 140%; /* 22.4px */
+    line-height: 140%;
     color: inx.$secondary-text-color;
   }
 
@@ -114,26 +117,43 @@
     font-size: 16px;
     font-weight: 400;
     color: inx.$tertiary-text-color;
-    line-height: 140%; /* 22.4px */
+    line-height: 140%;
   }
 }
 
 @media (max-width: 768px) {
   .testimonials {
+    padding: 0 16px;
+
     &__wrap {
-      margin: 64px 16px;
+      margin: 64px 0;
       padding: 24px;
       gap: 48px;
     }
 
     &__container {
-      grid-template-columns: repeat(2, 1fr); //2 колонки сверху
+      grid-template-columns: repeat(2, 1fr);
       gap: 24px;
     }
 
-    // Если карточек нечётное количество, последняя занимает всю ширину
     &__card:last-child:nth-child(odd) {
       grid-column: 1 / -1;
+    }
+  }
+}
+
+@media (max-width: 360px) {
+  .testimonials {
+    padding: 0;
+
+    &__wrap {
+      margin: 64px 0;
+      padding: 24px 16px;
+      gap: 48px;
+    }
+
+    &__container {
+      grid-template-columns: 1fr;
     }
   }
 }

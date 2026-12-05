@@ -79,3 +79,41 @@
     }
   }
 }
+
+@media screen and (max-width: 360px) {
+  .contact {
+    &__wrap {
+      width: 100%;
+      margin: 64px 0;
+    
+      padding-inline: 24px;
+      gap: 24px;
+    }
+
+    &__text {
+      padding: 64px 0;
+      gap: 12px;
+    }
+
+    &__title {
+      font-size: 36px;
+      letter-spacing: -0.72px;
+      line-height: 115%;
+    }
+
+    &__subtitle {
+      font-size: 24px;
+      line-height: 120%;
+    }
+
+    &__contact {
+      font-size: 16px;
+    }
+  }
+
+  .btn-login.btn-section {
+    width: 100%;               // растягиваем кнопку по ширине текстового блока
+    box-sizing: border-box;
+    justify-content: center;
+  }
+}

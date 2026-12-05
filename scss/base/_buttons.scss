@@ -9,6 +9,10 @@
   padding: 12px;
   border: 1px solid inx.$secondary-border-color;
   font-weight: 400;
+
+  &:hover {
+    background-color: #B8B8BA;
+  }
 }
 
 .btn-login {
@@ -21,6 +25,10 @@
   padding: 12px;
   border: 1px solid inx.$brand-border-color;
   font-weight: 400;
+
+  &:hover {
+    background-color: #1C1C1E;
+  }
 }
 
 @media screen and (max-width: 768px) {

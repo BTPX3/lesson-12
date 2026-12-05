@@ -6,7 +6,7 @@
 
   &__wrap {
     display: flex;
-    border-top: 1 solid inx.$border-color;
+    border-top: 1px solid inx.$border-color;
 
     width: 100%;
     padding: 32px 32px 160px 32px;
@@ -31,10 +31,10 @@
     font-size: 16px;
     font-weight: 600;
     line-height: 140%;
+    white-space: nowrap; 
   }
 
   &__title-nav {
-    color: #000;
     margin: 0;
     font-size: 16px;
     font-weight: 700;
