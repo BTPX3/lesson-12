@@ -86,7 +86,7 @@
   }
 }
 
-@media screen and (max-width: 768px) {
+@include inx.tablet {
   .faqs {
     &__wrap {
       margin: 64px 16px;
@@ -96,7 +96,7 @@
   }
 }
 
-@media screen and (max-width: 360px) {
+@include inx.mobile {
   .faqs {
     &__wrap {
       margin: 64px 0;

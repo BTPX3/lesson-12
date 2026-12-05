@@ -15,7 +15,6 @@
     align-items: center;
     gap: 48px;
     max-width: var(--container-size);
-    align-items: stretch;
   }
 
   &__img {
@@ -37,7 +36,7 @@
       display: flex;
       flex-direction: column;
       align-items: flex-start;
-      gap: 8;
+      gap: 8px;
     }
   }
 
@@ -51,7 +50,6 @@
 
   &__subtitle {
     margin: 0;
-    color: inx.$secondary-text-color;
     font-size: 20px;
     line-height: 120%;
     font-weight: 400;
@@ -65,7 +63,7 @@
     flex: 1 0 0;
   }
 }
-@media screen and (max-width: 768px) {
+@include inx.tablet {
   .about {
     &__wrap {
       flex-direction: column;
@@ -87,7 +85,7 @@
   }
 }
 
-@media screen and (max-width: 360px) {
+@include inx.mobile {
   .about {
     background-color: inx.$bg-color;
     &__wrap {

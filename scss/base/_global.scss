@@ -1,5 +1,9 @@
 @use "../abstracts/index" as inx;
 
+*, *::before, *::after {
+  box-sizing: border-box;
+}
+
 :root {
   --container-size: 1200px;
 }
@@ -17,4 +21,17 @@ body {
 
 section[id] {
   scroll-margin-top: 100px; /* Отступ сверху при переходе по якорю */
+}
+
+:focus-visible {
+  outline: 3px solid inx.$brand-bg-color;
+  outline-offset: 2px;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after {
+    transition: none !important;
+    animation: none !important;
+    scroll-behavior: auto !important;
+  }
 }

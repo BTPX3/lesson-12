@@ -43,11 +43,11 @@
 
 @media screen and (max-width: 768px) {
   .btn-know.hero-k {
-    width: 300px;
+    width: 100%;
   }
 
   .btn-login.hero-l {
-    width: 300px;
+    width: 100%;
     &::after {
       content: "Записатися на консультацію";
       font-size: 16px;
