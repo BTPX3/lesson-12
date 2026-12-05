@@ -22,3 +22,14 @@
   border: 1px solid inx.$brand-border-color;
   font-weight: 400;
 }
+
+@media screen and (max-width: 768px) {
+    .btn-login {
+        font-size: 0;
+    }
+
+    .btn-login::after {
+        content: "Записатися";
+        font-size: 16px;
+    }
+}

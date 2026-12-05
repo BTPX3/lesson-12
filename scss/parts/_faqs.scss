@@ -82,3 +82,13 @@
     line-height: 140%; /* 22.4px */
   }
 }
+
+@media screen and (max-width: 768px) {
+    .faqs {
+        &__wrap {
+            margin: 64px 16px;
+            padding: 64px 24px;
+            gap: 24px;
+        }
+    }
+}

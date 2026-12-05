@@ -40,16 +40,42 @@
     line-height: 120%;
   }
 
+
   &__contact {
+    margin: 0;
+    margin-top: 24px;
     font-size: 16px;
     font-weight: 400;
     line-height: 140%;
   }
-
 }
 
 .btn-login.btn-section {
-    color: inx.$text-color;
-    background-color: inx.$neutral-color;
-    border-color: inx.$secondary-border-color;
+  color: inx.$text-color;
+  background-color: inx.$neutral-color;
+  border-color: inx.$secondary-border-color;
+}
+
+@media screen and (max-width: 768px) {
+    .btn-login.btn-section {
+        font-size: 0;
+    }
+    .btn-login.btn-section::after {
+        content: "Записатися на консультацію";
+        font-size: 16px;
+    }
+  .contact {
+    &__wrap {
+      margin: 80px 16px;
+    }
+
+    &__text {
+      padding: 64px 24px;
+    }
+
+    &__title {
+      font-size: 48px;
+      letter-spacing: -0.96px;
+    }
+  }
 }

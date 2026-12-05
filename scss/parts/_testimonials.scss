@@ -4,7 +4,6 @@
   display: flex;
   flex-direction: column;
   align-items: center;
-  
 
   &__wrap {
     margin: 96px 24px;
@@ -47,7 +46,7 @@
     display: grid;
     // min(100%, 300px) не даст колонке стать шире экрана на узких телефонах
     grid-template-columns: repeat(auto-fit, minmax(min(100%, 300px), 1fr));
-    gap: 16px;
+    gap: 48px;
   }
 
   &__card {
@@ -119,11 +118,22 @@
   }
 }
 
-// Уменьшаем внутренние отступы на мобильных, чтобы карточкам хватало места
 @media (max-width: 768px) {
-  .testimonials__wrap {
-    margin: 48px auto;
-    padding: 24px 16px;
-    gap: 32px;
+  .testimonials {
+    &__wrap {
+      margin: 64px 16px;
+      padding: 24px;
+      gap: 48px;
+    }
+
+    &__container {
+      grid-template-columns: repeat(2, 1fr); //2 колонки сверху
+      gap: 24px;
+    }
+
+    // Если карточек нечётное количество, последняя занимает всю ширину
+    &__card:last-child:nth-child(odd) {
+      grid-column: 1 / -1;
+    }
   }
 }
