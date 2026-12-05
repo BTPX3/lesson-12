@@ -1,0 +1,90 @@
+@use "../abstracts/index" as inx;
+
+.footer {
+  display: flex;
+
+  &__wrap {
+    display: flex;
+    width: 100%;
+    padding: 32px 32px 160px 32px;
+    align-items: flex-start;
+    align-content: flex-start;
+    gap: 16px;
+    flex-wrap: wrap;
+  }
+
+  &__contact {
+    display: flex;
+    min-width: 240px;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 24px;
+    flex-shrink: 0;
+  }
+
+  &__title {
+    color: #000;
+    margin: 0;
+    font-size: 16px;
+    font-weight: 600;
+    line-height: 140%;
+  }
+
+  &__socials {
+    display: flex;
+    align-items: center;
+    gap: 16px;
+  }
+
+  &__social-media {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+  }
+
+  &__logo {
+    width: 24px;
+    height: 24px;
+    display: block;
+    object-fit: contain;
+  }
+
+  &__navigation {
+    display: flex;
+    align-items: flex-start;
+    gap: 16px;
+    flex: 1; // Занимает всё оставшееся место справа от блока соцсетей
+    flex-wrap: wrap;
+  }
+
+  &__col {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 12px;
+    flex: 1; // Делит ширину между тремя колонками поровну
+    min-width: 200px;
+  }
+
+  &__contacts {
+    font-style: normal; // Убирает стандартный курсив у тега <address>
+  }
+
+  &__list {
+    margin: 0;
+    padding: 0;
+    list-style: none;
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+  }
+
+  &__link,
+  &__text {
+    color: inx.$text-color;
+    text-decoration: none;
+    font-size: 16px;
+    font-weight: 400;
+    line-height: 140%;
+  }
+}

@@ -45,6 +45,7 @@
     text-decoration: none;
     font-size: 14px;
     padding: 8px;
+    font-weight: 600;
 
     &::first-letter {
       text-transform: uppercase;
@@ -54,16 +55,4 @@
       color: inx.$brand-text-color;
     }
   }
-}
-
-.btn-login {
-  cursor: pointer;
-  display: inline-block;
-  background-color: inx.$brand-bg-color;
-  color: inx.$on-brand-text-color;
-  font-size: 16px;
-  border-radius: 8px;
-  padding: 12px;
-  border: 1px solid inx.$brand-border-color;
-  font-weight: 400;
 }

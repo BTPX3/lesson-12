@@ -1,0 +1,24 @@
+@use "../abstracts/index" as inx;
+
+.btn-know {
+  cursor: pointer;
+  display: inline-block;
+  background-color: inx.$neutral-color;
+  font-size: 16px;
+  border-radius: 8px;
+  padding: 12px;
+  border: 1px solid inx.$secondary-border-color;
+  font-weight: 400;
+}
+
+.btn-login {
+  cursor: pointer;
+  display: inline-block;
+  background-color: inx.$brand-bg-color;
+  color: inx.$on-brand-text-color;
+  font-size: 16px;
+  border-radius: 8px;
+  padding: 12px;
+  border: 1px solid inx.$brand-border-color;
+  font-weight: 400;
+}

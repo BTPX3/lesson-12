@@ -1,0 +1,129 @@
+@use "../abstracts/index" as inx;
+
+.testimonials {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  
+
+  &__wrap {
+    margin: 96px 24px;
+    width: 100%;
+    max-width: var(--container-size);
+    background-color: inx.$bg-color;
+    padding: 64px;
+    box-sizing: border-box;
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 48px;
+  }
+
+  &__text-heading {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 8px;
+  }
+
+  &__title {
+    margin: 0;
+    line-height: 120%;
+    letter-spacing: -0.48px;
+    font-weight: 600;
+    font-size: 24px;
+  }
+
+  &__subtitle {
+    margin: 0;
+    line-height: 120%;
+    font-weight: 400;
+    font-size: 20px;
+    color: inx.$secondary-text-color;
+  }
+
+  &__container {
+    width: 100%;
+    display: grid;
+    // min(100%, 300px) не даст колонке стать шире экрана на узких телефонах
+    grid-template-columns: repeat(auto-fit, minmax(min(100%, 300px), 1fr));
+    gap: 16px;
+  }
+
+  &__card {
+    display: flex;
+    padding: 24px;
+    flex-direction: column;
+    background-color: inx.$bg-color;
+    border: 1px solid inx.$border-color;
+    border-radius: 8px;
+    min-width: 300px;
+
+    &-desc {
+      margin: 0;
+      line-height: 120%;
+      letter-spacing: -0.48px;
+      font-weight: 600;
+      font-size: 24px;
+
+      p {
+        margin: 0;
+      }
+    }
+
+    &-avatar-block {
+      display: flex;
+      align-items: flex-start;
+      align-self: stretch;
+      gap: 12px;
+    }
+  }
+
+  &__quote {
+    margin: 0;
+    height: 100%;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    gap: 24px;
+  }
+
+  &__image {
+    width: 40px;
+    height: 40px;
+    border-radius: 9999px;
+    object-fit: cover; // не сплющивает лицо, если исходник не квадратный
+    flex-shrink: 0;
+  }
+
+  &__author-info {
+    display: flex;
+    flex-direction: column;
+    gap: 4px;
+  }
+
+  &__author-name {
+    margin: 0;
+    font-weight: 600;
+    font-size: 16px;
+    line-height: 140%; /* 22.4px */
+    color: inx.$secondary-text-color;
+  }
+
+  &__author-role {
+    margin: 0;
+    font-size: 16px;
+    font-weight: 400;
+    color: inx.$tertiary-text-color;
+    line-height: 140%; /* 22.4px */
+  }
+}
+
+// Уменьшаем внутренние отступы на мобильных, чтобы карточкам хватало места
+@media (max-width: 768px) {
+  .testimonials__wrap {
+    margin: 48px auto;
+    padding: 24px 16px;
+    gap: 32px;
+  }
+}

@@ -1,0 +1,55 @@
+@use "../abstracts/index" as inx;
+
+.contact {
+  display: flex;
+  background-color: inx.$brand-bg-color;
+  color: inx.$on-brand-text-color;
+
+  &__wrap {
+    margin: 96px 24px;
+    display: flex;
+    box-sizing: border-box;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    gap: 24px;
+  }
+
+  &__text {
+    padding: 160px 64px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 8px;
+    align-self: stretch;
+  }
+
+  &__title {
+    margin: 0;
+    font-size: 72px;
+    font-weight: 700;
+    line-height: 120%;
+    letter-spacing: -2.16px;
+  }
+
+  &__subtitle {
+    margin: 0;
+    font-size: 32px;
+    font-weight: 400;
+    line-height: 120%;
+  }
+
+  &__contact {
+    font-size: 16px;
+    font-weight: 400;
+    line-height: 140%;
+  }
+
+}
+
+.btn-login.btn-section {
+    color: inx.$text-color;
+    background-color: inx.$neutral-color;
+    border-color: inx.$secondary-border-color;
+}

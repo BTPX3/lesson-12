@@ -2,8 +2,6 @@
 
 .hero {
   display: flex;
-  align-items: center;
-  justify-content: center;
   background-color: inx.$tertiary-brand-bg-color;
 
   &__wrap {
@@ -20,7 +18,7 @@
     max-width: var(--container-size);
   }
 
-  &__content {
+  &__text {
     margin-left: 24px;
     margin-right: 24px;
   }
@@ -45,15 +43,4 @@
     align-items: center;
     gap: 16px;
   }
-}
-
-.btn-know {
-  cursor: pointer;
-  display: inline-block;
-  background-color: inx.$neutral-color;
-  font-size: 16px;
-  border-radius: 8px;
-  padding: 12px;
-  border: 1px solid inx.$secondary-border-color;
-  font-weight: 400;
 }
