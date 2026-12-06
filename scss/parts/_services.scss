@@ -65,7 +65,7 @@
   }
 }
 
-@media screen and (max-width: 768px) {
+@include inx.tablet {
   .services {
     &.container {
       padding: 0 16px;
@@ -78,7 +78,7 @@
   }
 }
 
-@media screen and (max-width: 360px) {
+@include inx.mobile {
   .services {
     &.container {
       padding: 0 16px;

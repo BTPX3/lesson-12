@@ -121,7 +121,7 @@
   }
 }
 
-@media (max-width: 768px) {
+@include inx.tablet {
   .testimonials {
     padding: 0 16px;
 
@@ -142,7 +142,7 @@
   }
 }
 
-@media (max-width: 360px) {
+@include inx.mobile {
   .testimonials {
     padding: 0;
 

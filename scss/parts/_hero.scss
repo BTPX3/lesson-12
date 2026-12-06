@@ -41,7 +41,7 @@
   }
 }
 
-@media screen and (max-width: 768px) {
+@include inx.tablet {
   .btn-know.hero-k {
     width: 100%;
   }
@@ -79,7 +79,7 @@
   }
 }
 
-@media screen and (max-width: 360px) {
+@include inx.mobile {
   .hero {
     background-color: inx.$secondary-bg-color;
     &__wrap {
