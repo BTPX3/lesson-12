@@ -40,7 +40,6 @@
     line-height: 120%;
   }
 
-
   &__contact {
     margin: 0;
     margin-top: 24px;
@@ -56,18 +55,23 @@
   border-color: inx.$secondary-border-color;
 
   &:hover {
-    background-color: #B9B9B9;
+    background-color: #b9b9b9;
+  }
+
+  &:focus-visible {
+    outline: 3px solid inx.$border-color;
+    outline-offset: 2px;
   }
 }
 
 @include inx.tablet {
-    .btn-login.btn-section {
-        font-size: 0;
-    }
-    .btn-login.btn-section::after {
-        content: "Записатися на консультацію";
-        font-size: 16px;
-    }
+  .btn-login.btn-section {
+    font-size: 0;
+  }
+  .btn-login.btn-section::after {
+    content: "Записатися на консультацію";
+    font-size: 16px;
+  }
   .contact {
     &__wrap {
       margin: 80px 16px;
@@ -89,7 +93,7 @@
     &__wrap {
       width: 100%;
       margin: 64px 0;
-    
+
       padding-inline: 24px;
       gap: 24px;
     }
@@ -116,7 +120,7 @@
   }
 
   .btn-login.btn-section {
-    width: 100%;               // растягиваем кнопку по ширине текстового блока
+    width: 100%; // растягиваем кнопку по ширине текстового блока
     box-sizing: border-box;
     justify-content: center;
   }
