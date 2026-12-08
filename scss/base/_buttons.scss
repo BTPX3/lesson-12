@@ -10,7 +10,7 @@
   border: 1px solid inx.$secondary-border-color;
   font-weight: 400;
 
-  &:hover {
+  &:hover, &:focus {
     background-color: #B8B8BA;
   }
 }
@@ -26,7 +26,7 @@
   border: 1px solid inx.$brand-border-color;
   font-weight: 400;
 
-  &:hover {
+  &:hover, &:focus {
     background-color: #1C1C1E;
   }
 }
