@@ -1,0 +1,10 @@
+{
+  "name": "project-lessons12",
+  "scripts": {
+    "sass": "sass scss/main.scss css/main.css",
+    "sass:watch": "sass --watch scss/main.scss css/main.css"
+  },
+  "devDependencies": {
+    "sass": "^1.108.2"
+  }
+}
