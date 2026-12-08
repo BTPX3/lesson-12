@@ -27,10 +27,7 @@
 
   &__title {
     color: #000;
-    margin: 0;
-    font-size: 16px;
-    font-weight: 600;
-    line-height: 140%;
+    @include inx.section-title($size: 16px, $height: 140%);
   }
 
   &__title-nav {
@@ -94,7 +91,6 @@
     color: inx.$text-color;
     text-decoration: none;
     font-size: 16px;
-    font-weight: 400;
     line-height: 140%;
   }
 }

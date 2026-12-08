@@ -5,7 +5,6 @@
   flex-direction: column;
   align-items: center;
   padding: 0 24px;
-  box-sizing: border-box;
   width: 100%;
 
   &__wrap {
@@ -29,19 +28,11 @@
   }
 
   &__title {
-    margin: 0;
-    line-height: 120%;
-    letter-spacing: -0.48px;
-    font-weight: 600;
-    font-size: 24px;
+    @include inx.section-title;
   }
 
   &__subtitle {
-    margin: 0;
-    line-height: 120%;
-    font-weight: 400;
-    font-size: 20px;
-    color: inx.$secondary-text-color;
+    @include inx.section-subtitle
   }
 
   &__container {
@@ -62,11 +53,7 @@
     box-sizing: border-box;
 
     &-desc {
-      margin: 0;
-      line-height: 120%;
-      letter-spacing: -0.48px;
-      font-weight: 600;
-      font-size: 24px;
+      @include inx.section-title;
 
       p {
         margin: 0;
@@ -105,17 +92,13 @@
   }
 
   &__author-name {
-    margin: 0;
-    font-weight: 600;
-    font-size: 16px;
-    line-height: 140%;
+    @include inx.section-title($size:16px, $spacing: normal, $height: 140%);
     color: inx.$secondary-text-color;
   }
 
   &__author-role {
     margin: 0;
     font-size: 16px;
-    font-weight: 400;
     color: inx.$tertiary-text-color;
     line-height: 140%;
   }
