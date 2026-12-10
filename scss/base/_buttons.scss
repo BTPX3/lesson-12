@@ -9,6 +9,9 @@
   padding: 12px;
   border: 1px solid inx.$secondary-border-color;
   font-weight: 400;
+  color: inx.$text-color;
+  text-align: center;
+  text-decoration: none; 
 
   &:hover, &:focus {
     background-color: #B8B8BA;
@@ -25,6 +28,8 @@
   padding: 12px;
   border: 1px solid inx.$brand-border-color;
   font-weight: 400;
+  text-align: center;
+  text-decoration: none;
 
   &:hover, &:focus {
     background-color: #1C1C1E;

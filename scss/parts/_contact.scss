@@ -30,7 +30,7 @@
   }
 
   &__subtitle {
-    @include inx.section-subtitle(32px);
+    @include inx.section-subtitle($size: 32px, $color: inx.$on-brand-text-color);
   }
 
   &__contact {
